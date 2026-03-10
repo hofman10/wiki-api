@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Wikipedia Search App</title>
+    <meta property="og:title" content="Wikipedia Search App" />
+    <meta
+      property="og:description"
+      content="Search Wikipedia articles with a clean, responsive interface"
+    />
+    <meta property="og:image" content="./assets/images/wiki-logo.png" />
+    <link rel="stylesheet" href="./src/css/styles.css" />
+  </head>
+  <body>
+    <section class="wiki">
+      <header>
+        <div class="container">
+          <img src="./assets/images/wiki-logo.png" alt="Wikipedia Logo" />
+          <h3>Search Wikipedia</h3>
+          <form class="form">
+            <input type="text" class="form-input" placeholder="Search..." />
+            <button type="submit" class="submit-btn">search</button>
+          </form>
+        </div>
+      </header>
+      <!-- results -->
+      <main class="results">
+        <div class="articles"></div>
+      </main>
+    </section>
+    <noscript>Please enable JavaScript to use this app.</noscript>
+    <script type="module" src="./src/js/app.js"></script>
+  </body>
+</html>
