@@ -11,6 +11,13 @@
       content="Search Wikipedia articles with a clean, responsive interface"
     />
     <meta property="og:image" content="./assets/images/wiki-logo.png" />
+    <!-- favicon -->
+    <link
+      rel="shortcut icon"
+      href="./assets/images/favicon.svg"
+      type="image/x-icon"
+    />
+    <!-- css -->
     <link rel="stylesheet" href="./src/css/styles.css" />
   </head>
   <body>
@@ -19,12 +26,14 @@
         <div class="container">
           <img src="./assets/images/wiki-logo.png" alt="Wikipedia Logo" />
           <h3>Search Wikipedia</h3>
+
           <form class="form">
             <input type="text" class="form-input" placeholder="Search..." />
             <button type="submit" class="submit-btn">search</button>
           </form>
         </div>
       </header>
+
       <!-- results -->
       <main class="results">
         <div class="articles"></div>
