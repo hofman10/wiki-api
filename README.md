@@ -4,6 +4,10 @@
 
 A sleek and responsive web application that enables users to search for Wikipedia articles directly from a clean, user-friendly interface. Built with vanilla JavaScript, this project demonstrates modern frontend development practices, including API integration, asynchronous programming, and responsive design.
 
+## 🌐 Live Demo
+
+**[View Live Demo](https://wiki-navigator.netlify.app/)** 🚀
+
 ## 🚀 Features
 
 - **Instant Search**: Real-time search functionality powered by the Wikipedia API
@@ -19,23 +23,6 @@ A sleek and responsive web application that enables users to search for Wikipedi
 - **CSS3**: Custom properties (CSS variables), Flexbox, and modern styling techniques
 - **JavaScript (ES6+)**: Async/await, DOM manipulation, event handling, and ES6 modules
 - **Wikipedia API**: Public REST API for article search and retrieval
-
-## 📁 Project Structure
-
-```
-wikipedia-search-app/
-├── index.html              # Main HTML entry point
-├── README.md               # Project documentation
-├── src/
-│   ├── css/
-│   │   └── styles.css      # Application styles
-│   └── js/
-│       ├── app.js          # Main application logic
-│       └── wiki-urls.js    # API URL constants
-└── assets/
-    └── images/
-        └── wiki-logo.png   # Wikipedia logo asset
-```
 
 ## 📋 Prerequisites
 
